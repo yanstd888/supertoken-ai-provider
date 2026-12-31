@@ -18,7 +18,7 @@ Sign in at [supertoken.id](https://supertoken.id), buy a quota package, create a
 export SUPERTOKEN_API_KEY="st-..."
 ```
 
-The website and signup live at supertoken.id; the API origin is `https://std.ai.id/v1`.
+The website and signup live at supertoken.id; the API origin is `https://api.supertoken.id/v1`.
 
 ## Usage
 
@@ -51,7 +51,7 @@ import { createSuperToken } from "supertoken-ai-provider";
 
 const supertoken = createSuperToken({
   apiKey: process.env.SUPERTOKEN_API_KEY,
-  // baseURL: "https://std.ai.id/v1", // default; or SUPERTOKEN_BASE_URL
+  // baseURL: "https://api.supertoken.id/v1", // default; or SUPERTOKEN_BASE_URL
 });
 ```
 

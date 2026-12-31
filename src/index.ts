@@ -9,7 +9,7 @@ import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
  * subscription. It is an API credit service, not a cryptocurrency.
  *
  * The website and signup live at supertoken.id; the API origin is
- * https://std.ai.id/v1.
+ * https://api.supertoken.id/v1.
  *
  * @example
  * ```ts
@@ -29,7 +29,7 @@ export interface SuperTokenProviderSettings {
   /** API key. Defaults to the `SUPERTOKEN_API_KEY` environment variable. */
   apiKey?: string;
   /**
-   * Base URL. Defaults to `https://std.ai.id/v1`, or the
+   * Base URL. Defaults to `https://api.supertoken.id/v1`, or the
    * `SUPERTOKEN_BASE_URL` environment variable when set.
    */
   baseURL?: string;
@@ -50,7 +50,7 @@ export function createSuperToken(settings: SuperTokenProviderSettings = {}) {
     (typeof process !== "undefined"
       ? process.env.SUPERTOKEN_BASE_URL
       : undefined) ??
-    "https://std.ai.id/v1";
+    "https://api.supertoken.id/v1";
 
   return createOpenAICompatible({
     name: "supertoken",
