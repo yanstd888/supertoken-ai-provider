@@ -27,7 +27,7 @@ import { supertoken } from "supertoken-ai-provider";
 import { generateText } from "ai";
 
 const { text } = await generateText({
-  model: supertoken("st/GLM-5.3-Flash"),
+  model: supertoken("supertoken/glm-5.3-flash"),
   prompt: "Hello from SuperToken",
 });
 ```
@@ -36,13 +36,12 @@ Streaming, tool calling, and structured output work through the AI SDK as with a
 
 ## Models
 
-Model IDs keep SuperToken's `st/` prefix exactly as the API expects them. Availability depends on your package; see the [models page](https://supertoken.id/models) for the current catalog. Examples available on every paid plan:
+Use model IDs exactly as the catalog lists them, usually with the `supertoken/` prefix. Availability depends on your package; see the [models page](https://supertoken.id/models) for the current catalog. Examples available on every paid plan:
 
-- `st/GLM-5.3-Flash`
-- `st/deepseek-v4.1-flash`
-- `st/MiniMaxAI/MiniMax-M2.7`
-- `st/qwen/qwen-3.8-27b`
-- `st/gpt-6-luna`
+- `supertoken/glm-5.3-flash`
+- `supertoken/deepseek-v4.1-flash-1017`
+- `supertoken/deepseek-v4.1-flash-1214`
+- `supertoken/gpt-6-luna`
 
 ## Custom configuration
 

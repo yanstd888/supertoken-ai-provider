@@ -17,7 +17,7 @@ import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
  * import { generateText } from "ai";
  *
  * const { text } = await generateText({
- *   model: supertoken("st/GLM-5.3-Flash"),
+ *   model: supertoken("supertoken/glm-5.3-flash"),
  *   prompt: "Hello from SuperToken",
  * });
  * ```
